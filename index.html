@@ -13,7 +13,7 @@
 </script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vocab Tap - Travel Lite (Italian)</title>
+  <title>Vocab Tap - Travel Lite</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -419,7 +419,7 @@
     }
 
     .font-ko {
-      font-family: 'Inter', 'Noto Sans KR', sans-serif;
+      font-family: 'Noto Sans KR', 'Inter', sans-serif;
     }
 
     .font-mono-timer {
@@ -1689,7 +1689,7 @@
         </div>
 
         <p class="text-sm sm:text-base leading-relaxed max-w-xs" style="color: var(--text-secondary);">
-          Tap the matching English meaning on the Left or Right for each Italian word. The 10-minute timer starts only when you click Start Quiz.
+          Tap the matching English meaning on the Left or Right for each Korean word. The 10-minute timer starts only when you click Start Quiz.
         </p>
 
         <div class="flex flex-wrap items-center justify-center gap-2.5 mt-1">
@@ -1717,7 +1717,7 @@
             <div class="flex items-center gap-2">
               <span class="text-green-500 font-bold" id="live-correct">✓ 0</span>
               <span class="text-red-500 font-bold" id="live-wrong">✕ 0</span>
-              <button id="tts-mute-btn" type="button" class="icon-action-btn muted" style="width:auto;padding:0 8px;gap:4px;font-size:10px;font-weight:800;" title="Cycle Italian audio: Off → x1 → x2 → x3" aria-label="Cycle Italian audio repeat">
+              <button id="tts-mute-btn" type="button" class="icon-action-btn muted" style="width:auto;padding:0 8px;gap:4px;font-size:10px;font-weight:800;" title="Cycle Korean audio: Off → x1 → x2 → x3" aria-label="Cycle Korean audio repeat">
                 <svg id="tts-mute-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
                   <line x1="23" y1="9" x2="17" y2="15"></line>
@@ -1725,7 +1725,7 @@
                 </svg>
                 <span id="tts-mode-label">OFF</span>
               </button>
-              <button id="tts-replay-btn" type="button" class="icon-action-btn" title="Replay Italian audio once" aria-label="Replay Italian audio once">
+              <button id="tts-replay-btn" type="button" class="icon-action-btn" title="Replay Korean audio once" aria-label="Replay Korean audio once">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polyline points="23 4 23 10 17 10"></polyline>
                   <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
@@ -1743,10 +1743,10 @@
 
         <div class="py-7 sm:py-9 flex flex-col items-center justify-center gap-2.5">
           <div id="word-ko" class="font-ko text-4xl sm:text-5xl font-extrabold tracking-tight" style="color: var(--text-primary);">
-            il passaporto
+            김치
           </div>
           <div id="word-rom" class="text-base sm:text-lg font-medium tracking-wide" style="color: var(--text-secondary);">
-            eel pas-sa-por-to
+            gimchi
           </div>
         </div>
       </div>
@@ -1755,11 +1755,11 @@
       <div class="choices-grid" role="group" aria-label="Answer choices">
         <button id="choice-left" type="button" class="choice-box left-box">
           <span class="choice-hint">Left</span>
-          <span id="choice-left-text">passport</span>
+          <span id="choice-left-text">Kimchi</span>
         </button>
         <button id="choice-right" type="button" class="choice-box right-box">
           <span class="choice-hint">Right</span>
-          <span id="choice-right-text">ticket</span>
+          <span id="choice-right-text">Rice</span>
         </button>
       </div>
 
@@ -1841,7 +1841,7 @@
             <input
               id="wordlist-search"
               type="text"
-              placeholder="Filter Italian, sound, or English..."
+              placeholder="Filter Korean, rom, or English..."
               class="search-bar-input"
               autocomplete="off"
             />
@@ -1872,8 +1872,8 @@
     </footer>
   </div>
 
-  <!-- External Data File (ITALIAN version): Categories & Wordlists. Change the ?v= value every time you upload a new vocab_data.js so phones load the new one -->
-  <script src="vocab_data.js?v=20261221it2"></script>
+  <!-- External Data File: Categories & Wordlists. Change the ?v= value every time you upload a new vocab_data.js so phones load the new one -->
+  <script src="vocab_data.js?v=20261221g"></script>
 
   <script>
     (function () {
@@ -1881,9 +1881,9 @@
 
       const TOTAL_TIME_SECONDS = 600;
       const THEME_STORAGE_KEY = "korean_vocab_hub_theme";
-      const PROGRESS_STORAGE_KEY = "vocab_hub_progress_v1_it";
-      const STREAK_STORAGE_KEY = "vocab_hub_streak_v1_it";
-      const ACTIVE_DAYS_STORAGE_KEY = "vocab_hub_active_days_v1_it";
+      const PROGRESS_STORAGE_KEY = "vocab_hub_progress_v1";
+      const STREAK_STORAGE_KEY = "vocab_hub_streak_v1";
+      const ACTIVE_DAYS_STORAGE_KEY = "vocab_hub_active_days_v1";
       const VALID_THEMES = ["dark", "light", "peach", "mint", "lavender", "sky", "rose", "butter", "sage", "coral", "sand", "mist", "plum", "olive", "terracotta", "slate", "periwinkle"];
 
       // =========================================================================
@@ -2181,7 +2181,7 @@
       const completeWordlistBody = document.getElementById("complete-wordlist-body");
 
       // =========================================================================
-      // TEXT-TO-SPEECH (it-IT) — Italian voice, repeat x1/x2/x3
+      // TEXT-TO-SPEECH (ko-KR) — Auto 3x on card, Speaker = 1x, Ear = 2x
       // =========================================================================
       let ttsSessionId = 0;
       let ttsRepeatTimer = null;
@@ -2207,7 +2207,7 @@
       function pickKoreanVoice() {
         if (!("speechSynthesis" in window)) return null;
         const voices = window.speechSynthesis.getVoices() || [];
-        return voices.find((v) => /it[-_]?IT/i.test(v.lang)) || voices.find((v) => /^it/i.test(v.lang)) || null;
+        return voices.find((v) => /ko[-_]?KR/i.test(v.lang)) || voices.find((v) => /^ko/i.test(v.lang)) || null;
       }
 
       function stopTTS() {
@@ -2244,7 +2244,7 @@
           }
           remaining -= 1;
           const utter = new SpeechSynthesisUtterance(text);
-          utter.lang = "it-IT";
+          utter.lang = "ko-KR";
           const koVoice = pickKoreanVoice();
           if (koVoice) utter.voice = koVoice;
           utter.rate = 0.92;
@@ -3303,8 +3303,8 @@
             '<colgroup><col style="width: 9%;"><col style="width: 29%;"><col style="width: 29%;"><col style="width: 33%;"></colgroup>' +
             '<thead><tr class="text-[10px] sm:text-xs uppercase tracking-wide" style="color: var(--text-secondary); border-bottom: 1px solid var(--border-subtle);">' +
             '<th class="py-2 pr-1 font-semibold">#</th>' +
-            '<th class="py-2 px-1.5 font-semibold">Italian</th>' +
-            '<th class="py-2 px-1.5 font-semibold">Sound</th>' +
+            '<th class="py-2 px-1.5 font-semibold">Korean</th>' +
+            '<th class="py-2 px-1.5 font-semibold">Rom.</th>' +
             '<th class="py-2 pl-1.5 font-semibold">Meaning</th>' +
             '</tr></thead><tbody>' + rowsHtml + '</tbody></table>' +
             '<div class="text-[11px] font-semibold pt-2 text-right" style="color: var(--text-muted);">Words ' + startNum + '–' + endNum + ' of ' + filtered.length + ' (swipe left/right)</div>';
@@ -3608,7 +3608,7 @@
 
       const shieldToggleBtn = document.getElementById("shield-toggle-btn");
       const hubFreezeSub = document.getElementById("hub-freeze-sub");
-      const SHIELD_STORAGE_KEY = "vocab_hub_shield_on_it";
+      const SHIELD_STORAGE_KEY = "vocab_hub_shield_on";
       let shieldEnabled = true;
       try {
         const savedShield = localStorage.getItem(SHIELD_STORAGE_KEY);
